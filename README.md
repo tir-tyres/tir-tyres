@@ -1,3 +1,10 @@
+<details>
+  <summary>uhh copy town copied this thing souhh idk</summary>
+  <img width="300" height="100" alt="Zrzut ekranu 2026-12-02 220903" src="https://github.com/user-attachments/assets/f1d07ae5-4e39-4a9f-a867-9a474440cf30" />
+
+what do the bot need it for :fire::fire:
+</details>
+
 <img width="900" height="50" alt="clouds" src="https://github.com/user-attachments/assets/85a96190-db73-4930-9a41-e050db6338fe" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Sixtyfour&pause=1000&color=A8C7F7&multiline=true&width=435&lines=Isn't+the+sky+always..;so+spectacular..%3F.+.)](https://git.io/typing-svg)
